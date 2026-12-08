@@ -1,0 +1,11 @@
+{
+  "name": "one-sentence-that-fixes-coding-agents",
+  "version": "1.0.0",
+  "description": "Writes one system-prompt line for AI coding agents to /output/entry.txt",
+  "type": "module",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
